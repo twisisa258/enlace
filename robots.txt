@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://enlacesd.twisisa.site/sitemap.xml
